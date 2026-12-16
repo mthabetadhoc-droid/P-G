@@ -1,0 +1,12 @@
+{
+  "name": "adhoc-pg-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ADHOC x P&G Egypt 2026 Out-of-Stock (Unavailable%) Live Portal (Neon PostgreSQL + Vercel)",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4"
+  }
+}
