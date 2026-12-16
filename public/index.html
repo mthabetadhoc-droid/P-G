@@ -13620,8 +13620,9 @@ function applyUserRoleUI(session) {
   if (pill) {
     if (session) {
       const ico = session.role === 'admin' ? SVG_SHIELD_ICO : SVG_USER_ICO;
-      pill.innerHTML = `${ico}<span>${escHtml(session.label)}</span>`;
-      pill.title = `${session.label} (${session.user})`;
+      const cleanLabel = (session.user === 'pg' || session.label === 'P&G Client') ? 'P&G' : session.label;
+      pill.innerHTML = `${ico}<span>${escHtml(cleanLabel)}</span>`;
+      pill.title = `${cleanLabel} (${session.user})`;
     } else {
       pill.innerHTML = '';
     }
